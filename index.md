@@ -60,7 +60,7 @@ The mechanism by which this is achieved shares key structural similarities with 
 State of the art artificial intelligence completes the task of convex representation, however does not appear to leverage a compact, internal geometry.
 
 There are multiple, analogous mathematical formalisms through which this process can be described: the use of polynomials to approximate a function; the tuning of a wave to match a reference frequency; the gradual construction (stellation) of nested pyramids on top of each other to approximate a non-convex shape.
-These morphisms point toward a deeper, information geometry, formalised by the orthomodular lattice.
+These morphisms point toward a deeper, information geometry, formalised by an evolving state over an orthomodular lattice.
 
 We begin by exploring the role of **coherent observers** in physics, defined formally as a continuous, smooth map of phase transitions, that couples an unbounded hyperbolic exterior to a compact spherical interior, before explaining its morphism with the Gudermannian–Fisher–Rao isometry and Laplace–Fourier Wick duality.
 Drawing on the Hilbert Operator for Progressive Encoding (HOPE) framework (Mobahi & Bartlett, 2026), we then outline how deep networks perform compressed representations, without producing a compact representation of state space.
