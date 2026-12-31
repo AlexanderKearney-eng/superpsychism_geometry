@@ -117,9 +117,8 @@ Massive observers are known to break this scale-free conformal geometry, through
 One means of representing this, topologically, is to quotient the sphere $S^2$ by imposing a three dimensional vector field of tangential sum $0$ and Ambient Bower degree $0$.
 In the general case, causation will circulate across the boundary, as well as within the exterior space $\mathbb{R}^3 \setminus \bar{B}(1)$ and interior sphere $B^{\circ}(1)$.
 At the ''interaction limit'', and potentially always from its own perspective, causal power will be flat across its surface except at two points, which may rotate over time.
-
-representing causal power.
-In the general case, 
+The outcome of this is that on top of individual causal vectors which interact at the boundary, there is an emergent causal structure built from their interactions.
+Additionally, this structure is orthogonal to three, rather than two, causal directions in space, and may enforce consistency conditions due to the curvature at the boundary.
 
 For a smooth phase field $\Theta$, rest mass quantifies the Lorentz-invariant discrepancy between temporal and spatial phase accumulation via the relativistic Hamilton–Jacobi invariant:
 $$m = \frac{\hbar}{c^2}\sqrt{\left(\frac{\partial \Theta}{\partial t}\right)^2 - c^2\|\nabla_x \Theta\|_2^2}.$$
