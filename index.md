@@ -8,13 +8,46 @@ data_availability: |
 ---
 
 % The same title as in myst.yml.
-# Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod
+# The Geometry of Observation in Superpsychism: Physics, AI, and Conscious Agents
 
 ## Introduction
 
-In est adipiscing mollit ad ipsum ipsum ipsum esse duis lorem est deserunt [@dehaene2017; @seth2022]. Fugiat ut laboris excepteur ipsum consequat labore occaecat nisi est ea aute labore veniam labore fugiat. Occaecat aliquip est aliqua id ipsum ullamco culpa anim aute id esse adipiscing. Velit excepteur officia aliqua elit sint minim mollit excepteur pariatur commodo id. Commodo culpa anim cillum incididunt enim aliqua in deserunt ea qui est commodo exercitation in qui. Ex et sint proident exercitation ullamco cillum tempor quis aute. Sint quis consectetur nisi cillum commodo adipiscing cupidatat eiusmod consequat culpa exercitation quis ea excepteur ipsum ex dolor enim pariatur. In in exercitation esse eiusmod eiusmod commodo labore lorem cupidatat incididunt duis anim officia aute labore exercitation commodo veniam. Veniam aliquip anim magna cillum aute.
+## 1. Introduction
 
-Laborum excepteur lorem nostrud non qui sunt laborum deserunt est sint commodo proident sed consequat cupidatat aute ut laboris [@fleming2014]. Ex officia quis irure aute incididunt est commodo ullamco ea. Ullamco veniam lorem duis duis voluptate non voluptate minim aliquip reprehenderit ipsum proident labore velit. Aute in tempor officia consectetur proident aute proident qui sunt id dolore. Culpa est fugiat amet consectetur officia ipsum nisi lorem occaecat. Et magna elit proident voluptate tempor veniam aliqua amet eiusmod eiusmod dolore consequat est. Cillum magna esse pariatur aliqua aliquip nulla ad ea ex elit ipsum. Nostrud minim ullamco non incididunt dolore adipiscing dolore mollit excepteur commodo ut laborum reprehenderit. Sunt ipsum labore ipsum exercitation do dolor excepteur laborum eiusmod nisi pariatur commodo fugiat laboris duis culpa labore velit [@kadavath2022; @butlin2023].
+Neuroscience is not the only discipline which debates the phenomena of observation.
+Observation, including conscious observation, has long played a role in theoretical physics.
+The measurement problem, sparked by the observation that fundamental particles appear to ``know'' when they are being measured, debates the mechanisms behind consolidated existence.
+Standard interpretations include the Copenhagen and many-worlds interpretations; more fringe interpretations suggest that consciousness itself collapses the wavefunction.
+
+Superpsychism is an interdiscpilinary study of the physical properties of observation.
+The program asks whether the fundamental properties of observation scale up.
+In this paper, we explore the framework's abstract mathematics within an intuitive $3+1$-dimensional geometric structure.
+We identify geometric and dynamical princpiles of observation and approximation, before exploring their emergence in artificial intelligence.
+
+To begin with, we produce working definitions for some terms:
+
+| Term | Working Definition |
+| :--- | :--- |
+| **Sentience** | Sensing and responding to one's environment. |
+| **Consciousness** | The felt quality of experience. |
+| **Selfhood** | Awareness and experience of oneself as an entity distinct from one's environment. |
+| **Intelligence** | The capacity of a system to represent and respond to an exterior environment. |
+| **Life** | The capacity of a system to sustain its own organisation by extracting thermodynamic free energy from its environment. |
+
+Further, we define some mathematical terms which will appear as themes throughout the paper.
+
+| Term | Working Definition |
+| :--- | :--- |
+| **Convexity** |  |
+| **Projection** |  |
+| **Curvature** |  |
+| **Approximation** |  |
+| **Polynomial** |  |
+| **Smooth** |  |
+
+Disentangling these properties exposes the missing primitive in current debates: a substrate-independent structural account of **observation**. Under *superpsychism*—which models localised agents as emerging top-down from an irreducible whole rather than bottom-up from independent parts—an observer is neither an arbitrary input–output mapping nor a uniquely biological artefact. Extending the pre-geometric *Prototime* framework (Schneider, Bailey, & Kearney, 2026), we show that quantum mechanics and relativity share a single operational interface: collapse from non-Boolean orthomodular logic onto Boolean contexts. Geometrically, we characterise a **coherent observer** as a continuous, smooth map of phase transitions that couples an unbounded hyperbolic exterior to a compact spherical interior via the Gudermannian–Fisher–Rao isometry and Laplace–Fourier Wick duality.
+
+This geometric criterion clarifies the status of modern AI without minimizing its capabilities. Drawing on the Hilbert Operator for Progressive Encoding (HOPE) framework (Mobahi & Bartlett, 2026), we argue that deep networks and LLMs exhibit genuine cognitive structure because learning compresses representations inside a classical $L_2$ function space into a sparse core of invariants. Yet because these models implement inductive global mappings into non-compact output spaces—lacking non-Boolean contextuality, compact phase closure, and autonomous boundary invariance—they remain structurally distinct from coherent physical observers. In what follows, Section 2 summarizes the orthomodular Prototime foundation, Section 3 develops the spherical–hyperbolic observer geometry and its Bayesian interpretation, Section 4 contrasts this with HOPE-class deep networks, and Section 5 outlines implications for AI sentience and deductive, observer-grounded architectures.
 
 ## Results
 
