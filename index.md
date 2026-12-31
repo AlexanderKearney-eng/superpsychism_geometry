@@ -34,17 +34,6 @@ To begin with, we produce working definitions for some terms:
 | **Intelligence** | The capacity of a system to represent and respond to an exterior environment. |
 | **Life** | The capacity of a system to sustain its own organisation by extracting thermodynamic free energy from its environment. |
 
-Further, we define some mathematical terms which will appear as themes throughout the paper.
-
-| Term | Working Definition |
-| :--- | :--- |
-| **Convexity** |  |
-| **Projection** |  |
-| **Curvature** |  |
-| **Approximation** |  |
-| **Polynomial** |  |
-| **Smooth** |  |
-
 Further, we define several mathematical concepts that recur as unifying themes throughout this paper:
 
 | Term | Working Definition |
@@ -65,9 +54,15 @@ Further, we define several mathematical concepts that recur as unifying themes t
 | **Hilbert Operator** | A linear map on a Hilbert space which preserves some subset of the space, while removing other dimensions. Its rank describes the number of distinct dimensions which it preserves (E.g. approximating certain spaces of functions with a cubic polynomials $a_0 + a_1 x + a_2 x^2 + ax^3$) can be an example of a rank-4 Hilbert Operator. |
 | **Invariant** | A quantity or structural pattern that remains unchanged under coordinate shifts, rescalings, or symmetry transformations—separating intrinsic structure from artefacts of description. |
 
-Disentangling these properties exposes the missing primitive in current debates: a substrate-independent structural account of **observation**. Under *superpsychism*—which models localised agents as emerging top-down from an irreducible whole rather than bottom-up from independent parts—an observer is neither an arbitrary input–output mapping nor a uniquely biological artefact. Extending the pre-geometric *Prototime* framework (Schneider, Bailey, & Kearney, 2026), we show that quantum mechanics and relativity share a single operational interface: collapse from non-Boolean orthomodular logic onto Boolean contexts. Geometrically, we characterise a **coherent observer** as a continuous, smooth map of phase transitions that couples an unbounded hyperbolic exterior to a compact spherical interior via the Gudermannian–Fisher–Rao isometry and Laplace–Fourier Wick duality.
+Over the course of this study, we find a method for modeling observation which occurs at the fundamental physical level, and plausibly scales to human brains.
+Related to prior work which conceptualizes of intelligence as compression, or as Bayesian inference through a Markov blanket, ``observation'' can be understood physically as a means of representing an infinite state space of information in a finite, compact space, including through the use of Wick rotations.
+The mechanism by which this is achieved shares key structural similarities with models of computation in the brain.
+State of the art artificial intelligence completes the task of convex representation, however does not appear to leverage a compact, internal geometry.
 
-This geometric criterion clarifies the status of modern AI without minimizing its capabilities. Drawing on the Hilbert Operator for Progressive Encoding (HOPE) framework (Mobahi & Bartlett, 2026), we argue that deep networks and LLMs exhibit genuine cognitive structure because learning compresses representations inside a classical $L_2$ function space into a sparse core of invariants. Yet because these models implement inductive global mappings into non-compact output spaces—lacking non-Boolean contextuality, compact phase closure, and autonomous boundary invariance—they remain structurally distinct from coherent physical observers. In what follows, Section 2 summarizes the orthomodular Prototime foundation, Section 3 develops the spherical–hyperbolic observer geometry and its Bayesian interpretation, Section 4 contrasts this with HOPE-class deep networks, and Section 5 outlines implications for AI sentience and deductive, observer-grounded architectures.
+We begin by exploring the role of **coherent observers** in physics, defined formally as a continuous, smooth map of phase transitions, that couples an unbounded hyperbolic exterior to a compact spherical interior, before explaining its morphism with the Gudermannian–Fisher–Rao isometry and Laplace–Fourier Wick duality.
+Drawing on the Hilbert Operator for Progressive Encoding (HOPE) framework (Mobahi & Bartlett, 2026), we then outline how deep networks perform compressed representations, without producing a compact representation of state space.
+Compact representations, arguably, rely on filtering, while deep networks possess a more inductive flavor of reasoning.
+This may explain their differences to human reasoning.
 
 ## Results
 
