@@ -45,6 +45,26 @@ Further, we define some mathematical terms which will appear as themes throughou
 | **Polynomial** |  |
 | **Smooth** |  |
 
+Further, we define several mathematical concepts that recur as unifying themes throughout this paper:
+
+| Term | Working Definition |
+| :--- | :--- |
+| **Convexity** | A bowl-like geometric property: a straight line cannot be drawn drawn between two elements of a convex object without leaving the space. |
+| **Projection** | Collapsing a richer or higher-dimensional object onto a lower-dimensional subspace; a form of compression which retains select features. |
+| **Curvature** | A measure of how flat a space is, defined by the relationship between straight lines (e.g. on a flat surface parallel lines are defined precisely by an angle of $180^{\circ}$; on a sphere, two straight lines will always meet; on a pringle, lines might be parallel at more than one angle). |
+| **Approximation** | Replacing a complex or infinite-dimensional object with a simpler, tractable substitute which can become infinitessimally close to the true value. |
+| **Polynomial** | A function built from finite sums of non-negative whole-number powers of variables (e.g., $a_0 + a_1 x + a_2 x^2$); polynomials can arbitrarily approximate continuous functions, finite functions over any compact space. |
+| **Smooth** | Can be infinitely differentiated. |
+| **Compactness** | A self-contained space; formally, a finite-dimensional compact space has limited size (it is bounded) and contains all of its boundary points (is closed). |
+| **Wick rotation** | A method in physics for representing an unbounded, hyperbolic (negatively curved) space as a compact, spherical (positively curved) space, by expressing distance as a rotation (e.g., an analogue clock represents the unbounded space of time through the periodic ticks of seconds, minutes, and hours; the moon's rotation around the earth, and then the earth's rotation around the sun, are then used to represent longer passages of time; the matehmatical mechanism is similar). |
+| **Boolean lattice** | A logical structure which tracks concrete, falsifiable logical premises; for example, ``the sun rose at 8am in the UK today" is a statement which can be labelled conclusively true or false.|
+| **Orthomodular** | A logical structure which assigns context-dependent truth values. Plans and decisions, in day to day life, follow an orthomodular logical structure up until the point they are consolidated as an action. |
+| **Metric** | A mathematical method for measuring distance in space |
+| **Isometry** | A continuous, reversible (invertible) map from one metric space to another which preserves distance. |
+| **Hilbert space** | A complete vector space, potentially with infinitely many dimensions, that is equipped with an inner product (a mathematical tool to assign lengths and angles to objects). |
+| **Hilbert Operator** | A linear map on a Hilbert space which preserves some subset of the space, while removing other dimensions. Its rank describes the number of distinct dimensions which it preserves (E.g. approximating certain spaces of functions with a cubic polynomials $a_0 + a_1 x + a_2 x^2 + ax^3$) can be an example of a rank-4 Hilbert Operator. |
+| **Invariant** | A quantity or structural pattern that remains unchanged under coordinate shifts, rescalings, or symmetry transformations—separating intrinsic structure from artefacts of description. |
+
 Disentangling these properties exposes the missing primitive in current debates: a substrate-independent structural account of **observation**. Under *superpsychism*—which models localised agents as emerging top-down from an irreducible whole rather than bottom-up from independent parts—an observer is neither an arbitrary input–output mapping nor a uniquely biological artefact. Extending the pre-geometric *Prototime* framework (Schneider, Bailey, & Kearney, 2026), we show that quantum mechanics and relativity share a single operational interface: collapse from non-Boolean orthomodular logic onto Boolean contexts. Geometrically, we characterise a **coherent observer** as a continuous, smooth map of phase transitions that couples an unbounded hyperbolic exterior to a compact spherical interior via the Gudermannian–Fisher–Rao isometry and Laplace–Fourier Wick duality.
 
 This geometric criterion clarifies the status of modern AI without minimizing its capabilities. Drawing on the Hilbert Operator for Progressive Encoding (HOPE) framework (Mobahi & Bartlett, 2026), we argue that deep networks and LLMs exhibit genuine cognitive structure because learning compresses representations inside a classical $L_2$ function space into a sparse core of invariants. Yet because these models implement inductive global mappings into non-compact output spaces—lacking non-Boolean contextuality, compact phase closure, and autonomous boundary invariance—they remain structurally distinct from coherent physical observers. In what follows, Section 2 summarizes the orthomodular Prototime foundation, Section 3 develops the spherical–hyperbolic observer geometry and its Bayesian interpretation, Section 4 contrasts this with HOPE-class deep networks, and Section 5 outlines implications for AI sentience and deductive, observer-grounded architectures.
