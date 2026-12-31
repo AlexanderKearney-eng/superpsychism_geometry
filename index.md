@@ -118,8 +118,10 @@ One means of representing this, topologically, is to quotient the sphere $S^2$ b
 In the general case, causation will circulate across the boundary, as well as within the exterior space $\mathbb{R}^3 \setminus \bar{B}(1)$ and interior sphere $B^{\circ}(1)$.
 At the ''interaction limit'', and potentially always from its own perspective, causal power will be flat across its surface except at two points, which may rotate over time.
 The outcome of this is that on top of individual causal vectors which interact at the boundary, there is an emergent causal structure built from their interactions.
-Additionally, this structure is orthogonal to three, rather than two, causal directions in space, and may enforce consistency conditions due to the curvature at the boundary.
+Aggregated features can be derived in a principled fashion by integrating over the trangent space, which encounters singularities that break conformal geometry.
+Orientation of these singularities with respect to the boundary can impact which regions of external space the object interacts with.
 
+At the classical limit, quotienting the sphere to its mean values allows one to think of it as a point possessing non-conformal properties.
 For a smooth phase field $\Theta$, rest mass quantifies the Lorentz-invariant discrepancy between temporal and spatial phase accumulation via the relativistic Hamilton–Jacobi invariant:
 $$m = \frac{\hbar}{c^2}\sqrt{\left(\frac{\partial \Theta}{\partial t}\right)^2 - c^2\|\nabla_x \Theta\|_2^2}.$$
 Lifting proper time into a five-dimensional null cone with a Wick-rotated proper-time coordinate,
@@ -129,7 +131,8 @@ $$ct = \lambda, \qquad c\tau = \lambda\operatorname{sech}\nu, \qquad x = \lambda
 
 ### 3.2 The Gudermannian–Fisher–Rao Isometry and Bayesian Boosting
 
-Remarkably, this relativistic observer geometry is isometric to Bayesian inference over exponential families. In $1+1$ dimensions, enforcing sequential Boolean collapse along a chain of projections with probability $p \in (0,1)$ (Schneider, Bailey, & Kearney, 2026) generates the canonical binary exponential family $P_\nu(X=x) = \exp\bigl(\nu x - \psi(\nu)\bigr)$ on $\{-1,+1\}$, with natural parameter (rapidity / half log-odds) $\nu = \frac{1}{2}\ln\frac{p}{1-p}$ and convex log-partition function $\psi(\nu) = \ln(2\cosh\nu)$. Under this correspondence:
+This geometry of observation accounts only partially for fundamental models in physics, however it relies on a geometry commonly used in computational neuroscience and is isometric to Bayesian inference over exponential families.
+In $1+1$ dimensions, enforcing sequential Boolean collapse along a chain of projections with probability $p \in (0,1)$ (Schneider, Bailey, & Kearney, 2026) generates the canonical binary exponential family $P_\nu(X=x) = \exp\bigl(\nu x - \psi(\nu)\bigr)$ on $\{-1,+1\}$, with natural parameter (rapidity / half log-odds) $\nu = \frac{1}{2}\ln\frac{p}{1-p}$ and convex log-partition function $\psi(\nu) = \ln(2\cosh\nu)$. Under this correspondence:
 
 * **Bayesian updating is a Lorentz boost:** Conditioning on independent evidence translates the natural parameter linearly, $\nu \mapsto \nu + \Delta\nu$, which induces the exact Einstein velocity-addition law on the expectation parameter $\beta = \psi'(\nu) = \tanh\nu$.
 * **Prototime free energy is KL divergence:** The convex Legendre dual $\mathcal{F}[\nu] = \nu\tanh\nu - \ln\cosh\nu$ is identically $D_{\mathrm{KL}}(P_\nu \,\|\, P_0)$ from the unbiased rest-frame prior $P_0$.
@@ -144,11 +147,14 @@ $$4\,ds_{\mathrm{Bures}}^2 = d\theta^2 + \sin^2\theta\,d\Omega_{S^2}^2 = \operat
 
 ### 3.3 Wick Rotation, Fourier Duality, and Mass as Path Lifting
 
-Real hyperbolic compression alone cannot sustain an observer across an unbounded dynamical history: as $|\nu| \to \infty$, $\tanh\nu$ saturates at the boundary and the Fisher metric $\operatorname{sech}^2\nu \to 0$, blinding the system to further change. **Wick rotation** ($\nu \mapsto ik$, $\beta \mapsto it/\hbar$) resolves this obstruction by realizing Cartan duality on the complexified Lorentz algebra,
+Real hyperbolic compression alone cannot sustain an observer across an unbounded dynamical history: as $|\nu| \to \infty$, $\tanh\nu$ saturates at the boundary and the Fisher metric $\operatorname{sech}^2\nu \to 0$, blinding the system to further change.
+**Wick rotation** ($\nu \mapsto ik$, $\beta \mapsto it/\hbar$) resolves this obstruction by realizing Cartan duality on the complexified Lorentz algebra,
 $$\mathfrak{sl}(2,\mathbb{C}) = \mathfrak{su}(2) \oplus i\,\mathfrak{su}(2),$$
 exchanging the negative-curvature hyperbolic exterior ($\mathbb{H}^3$) for the positive-curvature compact spherical interior ($SU(2) \cong S^3$). Analytically, Wick rotation conjugates the Gudermannian into its own inverse ($\mathrm{gd}(i\theta) = i\,\mathrm{gd}^{-1}(\theta)$) and converts the real exponential-family **Laplace transform** $Z(\nu)$ into the lossless, unitary **Fourier transform** on $L^2$.
 
-Crucially, wrapping unbounded evolution onto compact $U(1)$ phase rotations $z(t) = e^{i\Theta(t)}$ does not collapse global uniqueness modulo $2\pi$ once the observer's rate of change is factored in. Pulling back the Maurer–Cartan $1$-form $-iz^{-1}dz = d\Theta$ extracts the unwrapped Compton phase rate $\dot{\Theta}$ (mass-energy) directly in the tangent fiber $\mathbb{R}$; by unique path lifting for the universal cover $\mathbb{R} \to U(1)$, integrating a smooth observer's continuous phase rate uniquely reconstructs the unwrapped oscillation counts $N_{AB} = \frac{1}{2\pi}\Delta\Theta$. A coherent physical observer therefore requires both Cartan sectors coupled across its boundary: non-saturating compact phase continuity to sustain itself, and hyperbolic Bayesian updating to register external records.
+Wrapping unbounded evolution onto compact $U(1)$ phase rotations $z(t) = e^{i\Theta(t)}$ does not collapse global uniqueness modulo $2\pi$ once dynamics are factored in.
+Pulling back the Maurer–Cartan $1$-form $-iz^{-1}dz = d\Theta$ extracts the unwrapped Compton phase rate $\dot{\Theta}$ (mass-energy) directly in the tangent fiber $\mathbb{R}$; by unique path lifting for the universal cover $\mathbb{R} \to U(1)$, integrating a smooth observer's continuous phase rate uniquely reconstructs the unwrapped oscillation counts $N_{AB} = \frac{1}{2\pi}\Delta\Theta$.
+A coherent physical observer therefore will perform hyperbolic Bayesian updating to register external records, while self-sustaining with non-saturating compact phase continuity.
 
 
 
