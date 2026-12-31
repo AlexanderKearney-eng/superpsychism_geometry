@@ -91,6 +91,66 @@ Non-relativistic quantum mechanics observes this structure across space, i.e. Ca
 An observer is a timelike curve, accompanied with a quotient space of Cauchy slices.
 As it moves forward in time, the horizon of objects it may interact with expands.
 
+## 3. Coherent Observers: Compact Representations of Unboundedness
+
+The Bloch sphere and Causal geometries provide a means to picture this geometrically.
+As outlined by Fields, entanglement in quantum mechanics can be conceptualized as maximal information exchange across a boundary, and light can be understood as information which travels solely across this boundary.
+We build on this work by conceptualizing of light as a causal chain which propagates linearly, and mass as one which possesses angular (interior) causal properties.
+If ``degree of causation'' acts as a fundamental, conserved physical quantity, then its accounting at any particular instant entails exclusive properties.
+Mass, at the classical limit, can be conceptualized as the rate at which internal causation accumulates, while proper time acts as its counter.
+
+The geometries observed in physics can be derived from the principle that ``degree of causation'' remains conserved within a physical space.
+A constant speed of light, from the perspective of a massive observer, can be derived from the principle that, fundamentally, inward-facing causation slows its propagation in linear space.
+Further, it is possible that the existence of a boundary enforces consistency conditions, though this claim is subject to further study.
+
+### 3.1 Null-Ray Geometry, Mass, and the 5D Null Cone
+
+In the massless limit, causal structure admits a coordinate-free representation as a directed acyclic graph of null rays weighted by integer phase-oscillation counts $N_{AB} = E(t_B - t_A)/h$.
+Consistency conditions enforce the condition that causation in light unfolds at a constant rate; this may arise from the fact that a spherical boundary (described below) ensures that all interacting rays of light hit the boundary at a right angle; the massive observer, therefore, ''sees'' a direction from which lightlike causation arrives and differing rates at which causation unfolds relative to the unfolding rate at its boundary.
+However, the ``shape'' of causation in reference to its boundary is invariant across these, while unique to light's geometry.
+The directional Gram matrix $K_{\alpha\beta} := 1 - \sqrt{R_{\alpha\beta}R_{\beta\alpha}} = \langle n_\alpha, n_\beta\rangle$ can be constructed from this, and its rank may bound the spatial dimension ($\operatorname{rank}(K) \le 3$) (subject to further analysis).
+
+On a three-dimensional spatial manifold (Cauchy slice), the space of potential lightlike directions forms a five-dimensional contact manifold $\mathcal{N}_5 \cong \mathbb{R}^3 \times S^2$.
+Any particular countable configuration induces a polyhedron which evolves over time, compressing an uncountable non-Boolean family of fibers into a countable collection of Boolean records.
+
+Massive observers are known to break this scale-free conformal geometry, through the accumulation of proper time $\tau$.
+One means of representing this, topologically, is to quotient the sphere $S^2$ by imposing a three dimensional vector field of tangential sum $0$ and Ambient Bower degree $0$.
+In the general case, causation will circulate across the boundary, as well as within the exterior space $\mathbb{R}^3 \setminus \bar{B}(1)$ and interior sphere $B^{\circ}(1)$.
+At the ''interaction limit'', and potentially always from its own perspective, causal power will be flat across its surface except at two points, which may rotate over time.
+
+representing causal power.
+In the general case, 
+
+For a smooth phase field $\Theta$, rest mass quantifies the Lorentz-invariant discrepancy between temporal and spatial phase accumulation via the relativistic Hamilton–Jacobi invariant:
+$$m = \frac{\hbar}{c^2}\sqrt{\left(\frac{\partial \Theta}{\partial t}\right)^2 - c^2\|\nabla_x \Theta\|_2^2}.$$
+Lifting proper time into a five-dimensional null cone with a Wick-rotated proper-time coordinate,
+$$\sigma^2 = (ct)^2 + (ic\tau)^2 - \|x\|_2^2 = 0,$$
+realizes every massive timelike trajectory as a null curve whose internal rest-frame Compton phase rate $\omega_C = mc^2/\hbar$ obeys time dilation $d\Theta/dt = \gamma^{-1}\omega_C$ and $E^2/c^2 = m^2c^2 + \|p\|_2^2$. Parameterizing this cone by affine scale $\lambda = ct$, external hyperbolic rapidity $\nu \in [0,\infty)$, and spatial orientation $n(\alpha,\beta) \in S^2$ yields
+$$ct = \lambda, \qquad c\tau = \lambda\operatorname{sech}\nu, \qquad x = \lambda\tanh\nu\, n(\alpha,\beta).$$
+
+### 3.2 The Gudermannian–Fisher–Rao Isometry and Bayesian Boosting
+
+Remarkably, this relativistic observer geometry is isometric to Bayesian inference over exponential families. In $1+1$ dimensions, enforcing sequential Boolean collapse along a chain of projections with probability $p \in (0,1)$ (Schneider, Bailey, & Kearney, 2026) generates the canonical binary exponential family $P_\nu(X=x) = \exp\bigl(\nu x - \psi(\nu)\bigr)$ on $\{-1,+1\}$, with natural parameter (rapidity / half log-odds) $\nu = \frac{1}{2}\ln\frac{p}{1-p}$ and convex log-partition function $\psi(\nu) = \ln(2\cosh\nu)$. Under this correspondence:
+
+* **Bayesian updating is a Lorentz boost:** Conditioning on independent evidence translates the natural parameter linearly, $\nu \mapsto \nu + \Delta\nu$, which induces the exact Einstein velocity-addition law on the expectation parameter $\beta = \psi'(\nu) = \tanh\nu$.
+* **Prototime free energy is KL divergence:** The convex Legendre dual $\mathcal{F}[\nu] = \nu\tanh\nu - \ln\cosh\nu$ is identically $D_{\mathrm{KL}}(P_\nu \,\|\, P_0)$ from the unbiased rest-frame prior $P_0$.
+* **Proper time is Fisher–Rao length:** The Fisher–Rao metric $g_{\mathrm{FR}}(\nu) = \psi''(\nu) = \operatorname{sech}^2\nu = \gamma^{-2}$ equals $(d\tau/dt)^2$, giving $\tau^2 = t^2\operatorname{sech}^2\nu$ along constant-rapidity worldlines.
+
+Applying the **Gudermannian map** $\theta = \mathrm{gd}(\nu)$ ($\sin\theta = \tanh\nu$, $\cos\theta = \operatorname{sech}\nu$, $d\theta = \operatorname{sech}\nu\,d\nu$) pulls the curved Fisher–Rao metric of unbounded natural parameters isometrically onto compact spherical arc length—and, under the square-root amplitude embedding $(\sqrt{p},\sqrt{1-p}) = (\cos\phi,\sin\phi) \in S^1_+$, onto the Fubini–Study metric:
+$$ds_{\mathrm{FR}}^2 = \operatorname{sech}^2\nu\,d\nu^2 = d\theta^2 = 4\,d\phi^2.$$
+Here $\theta = 0$ ($\nu = 0$) marks pure rest and selfhood (maximal proper-time accumulation, zero free energy), whereas $\theta = \pi/2$ ($\nu \to \infty$) marks the lightlike boundary ($\tau = 0$).
+
+In $3+1$ dimensions, the bridge lifts directly to the minimal non-Boolean OML $\mathcal{P}(\mathbb{C}^2)$ reconstructed inside a Prototime basin. Identifying Minkowski $4$-vectors with Hermitian operators $X = x^0 I + \vec{x}\cdot\vec{\sigma}$ ($\det X = s^2$) maps null rays onto rank-$1$ projectors on the celestial sphere $S^2 \cong \mathbb{CP}^1$, and massive observers onto full-rank density matrices in the quantum exponential family $\rho(\vec{\nu}) = \frac{e^{\vec{\nu}\cdot\vec{\sigma}}}{2\cosh\|\vec{\nu}\|}$, whose proper-time factor is set by mixedness: $2\sqrt{\det\rho} = \operatorname{sech}\nu = \cos\theta$. Under the congruence action of $SO_0(3,1) \cong PSL(2,\mathbb{C})$, polar decomposition $A = UH$ splits every transformation into a compact unitary rotation ($U \in SU(2)$, preserving intra-basin $\Phi_s$) and a hyperbolic Bayesian boost ($H = e^{\frac{1}{2}\vec{\nu}\cdot\vec{\sigma}}$), conformally tying hyperbolic rapidity space $\mathbb{H}^3$ to the compact Bures (Quantum Fisher) hemisphere $S^3_+$:
+$$4\,ds_{\mathrm{Bures}}^2 = d\theta^2 + \sin^2\theta\,d\Omega_{S^2}^2 = \operatorname{sech}^2\nu\Bigl(d\nu^2 + \sinh^2\nu\,d\Omega_{S^2}^2\Bigr) = \cos^2\theta\,ds_{\mathbb{H}^3}^2.$$
+
+### 3.3 Wick Rotation, Fourier Duality, and Mass as Path Lifting
+
+Real hyperbolic compression alone cannot sustain an observer across an unbounded dynamical history: as $|\nu| \to \infty$, $\tanh\nu$ saturates at the boundary and the Fisher metric $\operatorname{sech}^2\nu \to 0$, blinding the system to further change. **Wick rotation** ($\nu \mapsto ik$, $\beta \mapsto it/\hbar$) resolves this obstruction by realizing Cartan duality on the complexified Lorentz algebra,
+$$\mathfrak{sl}(2,\mathbb{C}) = \mathfrak{su}(2) \oplus i\,\mathfrak{su}(2),$$
+exchanging the negative-curvature hyperbolic exterior ($\mathbb{H}^3$) for the positive-curvature compact spherical interior ($SU(2) \cong S^3$). Analytically, Wick rotation conjugates the Gudermannian into its own inverse ($\mathrm{gd}(i\theta) = i\,\mathrm{gd}^{-1}(\theta)$) and converts the real exponential-family **Laplace transform** $Z(\nu)$ into the lossless, unitary **Fourier transform** on $L^2$.
+
+Crucially, wrapping unbounded evolution onto compact $U(1)$ phase rotations $z(t) = e^{i\Theta(t)}$ does not collapse global uniqueness modulo $2\pi$ once the observer's rate of change is factored in. Pulling back the Maurer–Cartan $1$-form $-iz^{-1}dz = d\Theta$ extracts the unwrapped Compton phase rate $\dot{\Theta}$ (mass-energy) directly in the tangent fiber $\mathbb{R}$; by unique path lifting for the universal cover $\mathbb{R} \to U(1)$, integrating a smooth observer's continuous phase rate uniquely reconstructs the unwrapped oscillation counts $N_{AB} = \frac{1}{2\pi}\Delta\Theta$. A coherent physical observer therefore requires both Cartan sectors coupled across its boundary: non-saturating compact phase continuity to sustain itself, and hyperbolic Bayesian updating to register external records.
+
 
 
 
