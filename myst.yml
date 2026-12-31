@@ -2,25 +2,25 @@ version: 1
 
 # Your paper's metadata. Fill in the form below; do not add `extends:`.
 # https://scholar.nexus/oaktree-sapling/start/paper
-project:
+project: The geometry of observation
   # An id unique in the journal.
   # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
-  github: https://github.com/ai-sentience/aiss-paper-template
+  id: ALEXANDER-KEARNEY
+  title: The Geometry of Observation in Superpsychism
+  github: https://github.com/AlexanderKearney-eng/superpsychism_geometry
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+  authors:
+     - name:
+         given: Alexander
+         family: Kearney
+       orcid: 0009-0001-2880-8760
   #     affiliations:
   #       - Your Institution
-  #     email: you@example.org
+       email: a.kearney.research@gmail.com
   #     corresponding: true
-  #     roles:
+       roles:
   #       - conceptualization
-  #       - writing - original draft
+         - writing - original draft
   # keywords:
   #   - keyword one
   #   - keyword two
